@@ -1,0 +1,138 @@
+.iconButton {
+    border-radius: 4px !important;
+    padding: 4px !important;
+}
+
+/* Left Panel */
+.leftBarContainer {
+    padding: 20px;
+    width: 280px;
+    background-color: #1F2937;
+    color: #fff;
+    font-size: 14px;
+}
+
+.boardTitleWrapper {
+    display: flex;
+    align-items: center;
+}
+
+.boardTitle {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.divider {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    height: 1px;
+    width: 100%;
+    background-color: #374151;
+}
+
+.leftBarButtonWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.leftBarButton {
+    padding: 5px;
+    gap: 5px;
+    justify-content: flex-start !important;
+    text-transform: none !important;
+    color: #fff !important;
+    cursor: pointer;
+}
+
+.leftBarButton:hover {
+  background-color: #374151;
+}
+
+.memberWrapper {
+    display: flex;
+    align-items: center;
+    font-size: 14px
+}
+
+.memberIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5px;
+    width: 25px; 
+    height: 25px; 
+    border-radius: 100px; 
+    background-color: #4366f1;
+    color: #fff;
+}
+
+.memberRoleSelect {
+    font-size: 14px !important; 
+    height: 20px;
+    width: 70px; 
+    color: #cdcdcd !important;
+    border: none;
+}
+
+.memberRoleSelect .MuiSelect-select {
+    padding: 0px;
+    padding-right: 0px !important;
+}
+
+.memberRoleSelect .MuiOutlinedInput-notchedOutline {
+    display: none;
+}
+
+.memberRoleSelect .MuiSvgIcon-root {
+    fill: #cdcdcd;
+    font-size: 20px;
+    margin-right: -5px;
+}
+
+/* Toolbar */
+.toolbarContainer {
+    position: absolute;
+    left: 50%;
+    bottom: 30px;
+    transform: translate(-50%, 0%);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #e5e5e5;
+    font-size: 14px;
+}
+
+.toolbarDivider {
+    height: -webkit-fill-available; 
+    width: 1px; 
+    background-color: #333;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+input[type="color"] {
+    width: 20px;
+    height: 20px;
+    padding: 0px;
+    border: none;
+    border-radius: 3px; 
+    cursor: pointer;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+
+
+input[type="color"]::-webkit-color-swatch {
+    border: none; 
+    border-radius: 3px;
+}
+
+input[type='range'] { 
+    accent-color: #3b82f6; 
+}
+

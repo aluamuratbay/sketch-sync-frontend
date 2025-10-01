@@ -1,0 +1,96 @@
+.loginContainer {
+   display: flex;
+   height: 100vh;
+}
+
+/* Left panel */
+.leftPanelContainer {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding-left: 100px;
+	width: 100%;
+	color: #fff;
+	/* background: linear-gradient(135deg, #6366f1, #3b82f6); */
+	background: #1e293b;
+}
+
+.app-title {
+	font-size: 42px;
+	font-weight: bold;
+	margin: 0px;
+	margin-bottom: 20px;
+}
+
+.tagline {
+	font-size: 20px;
+	margin: 0px;
+	margin-bottom: 5px;
+}
+
+.description {
+	font-size: 14px;
+	opacity: 0.9;
+	margin: 0px;
+	margin-bottom: 20px;
+}
+
+.illustration {
+	max-width: 500px;
+}
+
+/* Right panel */
+.rightPanelContainer {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 0px 80px;
+}
+
+.headerText {
+	font-size: 17px;
+	font-weight: 600;
+	/* margin-bottom: 10px; */
+}
+
+.createAccountText {
+	font-size: 13px; 
+	color: #595959;
+}
+
+.createAccountLink {
+	text-decoration: underline; 
+	cursor: pointer;
+}
+
+.inputLabel {
+	margin-bottom: 3px; 
+	font-size: 14px;
+}
+
+.signInContainer {
+	display: flex; 
+	flex-direction: column;
+	gap: 10px;
+	margin-bottom: 200px;
+}
+
+.signUpContainer {
+	display: flex; 
+	flex-direction: column;
+	gap: 10px;
+}
+
+.loginErrorContainer {
+	font-size: 13px;
+	justify-content: space-between;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px;
+	padding-left: 15px;
+	background-color: var(--login-error-background);
+	border: 1px solid var(--login-error-border);
+	border-radius: 4px;
+	color: var(--login-error-text);
+}
